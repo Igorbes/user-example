@@ -1,0 +1,10 @@
+.idea
+/target
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+/stats-grabber.iml
+/ru.inside4you.facade-service.iml
+/src/main/resources/tmp
+/src/main/resources/dictionary/file.db
+/demo.users.iml
